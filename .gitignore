@@ -26,6 +26,9 @@ wheels/
 .installed.cfg
 *.egg
 
+# Hypothesis (PBT cache)
+.hypothesis/
+
 # Anaconda
 .conda/
 
